@@ -40,12 +40,14 @@ para a página de produtos do saucedemo.
 
 ## 7. Resultado obtido
 
-- STATUS: APROVADO!
+STATUS: APROVADO!
+
 A página realizou o redirecionamento com sucesso, ingressando na página principal de produtos do site, portanto o teste foi aprovado.
 
 ## 8. Conclusão
 
-- STATUS: PASSOU!
+STATUS: PASSOU!
+
 O Sistema cumpriu o seu papel corretamente sem falhas ou bugs visíveis, dessa forma sendo apto para utilização em produção as funcionalidades testadas.
 
 ## 9. Especificações do local de teste
