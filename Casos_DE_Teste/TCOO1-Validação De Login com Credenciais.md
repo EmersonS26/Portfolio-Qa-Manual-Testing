@@ -51,6 +51,6 @@ O Sistema cumpriu o seu papel corretamente sem falhas ou bugs visíveis, dessa f
 ## 9. Especificações do local de teste
 
 Navegador: Chrome
-Sistema operacional: Windows
-Ambiente: SauceDemo (Swag Labs-web)
-Data da execução: 05/12/2026
+- Sistema operacional: Windows
+- Ambiente: SauceDemo (Swag Labs-web)
+- Data da execução: 05/12/2026
